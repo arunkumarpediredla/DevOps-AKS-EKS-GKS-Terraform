@@ -1,0 +1,7 @@
+project_id        = "REPLACE_WITH_YOUR_GCP_PROJECT_ID"
+region            = "asia-south1"
+environment_name  = "staging"
+business_division = "retail"
+network_name      = "retail-staging-gke-vpc"
+mysql_tier        = "db-custom-2-7680"
+postgres_tier     = "db-custom-2-7680"

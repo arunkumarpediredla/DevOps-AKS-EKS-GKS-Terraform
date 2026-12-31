@@ -1,0 +1,12 @@
+project_id                    = "REPLACE_WITH_YOUR_GCP_PROJECT_ID"
+region                        = "asia-south1"
+environment_name              = "prod"
+business_division             = "retail"
+network_name                  = "retail-prod-gke-vpc"
+subnetwork_name               = "prod-gke-subnet"
+pods_secondary_range_name     = "prod-gke-pods"
+services_secondary_range_name = "prod-gke-services"
+cluster_name                  = "cluster"
+node_machine_type             = "e2-standard-4"
+node_min_count                = 1
+node_max_count                = 6

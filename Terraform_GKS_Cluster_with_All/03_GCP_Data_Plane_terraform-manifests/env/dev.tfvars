@@ -1,0 +1,7 @@
+project_id        = "REPLACE_WITH_YOUR_GCP_PROJECT_ID"
+region            = "asia-south1"
+environment_name  = "dev"
+business_division = "retail"
+network_name      = "retail-dev-gke-vpc"
+mysql_tier        = "db-f1-micro"
+postgres_tier     = "db-f1-micro"

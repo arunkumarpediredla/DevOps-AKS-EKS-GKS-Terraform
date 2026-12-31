@@ -1,0 +1,8 @@
+project_id              = "REPLACE_WITH_YOUR_GCP_PROJECT_ID"
+region                  = "asia-south1"
+environment_name        = "dev"
+business_division       = "retail"
+network_name            = "retail-dev-gke-vpc"
+node_subnet_cidr        = "10.30.0.0/20"
+pods_secondary_cidr     = "10.31.0.0/16"
+services_secondary_cidr = "10.32.0.0/20"

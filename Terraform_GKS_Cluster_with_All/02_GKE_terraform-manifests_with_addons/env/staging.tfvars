@@ -1,0 +1,12 @@
+project_id                    = "REPLACE_WITH_YOUR_GCP_PROJECT_ID"
+region                        = "asia-south1"
+environment_name              = "staging"
+business_division             = "retail"
+network_name                  = "retail-staging-gke-vpc"
+subnetwork_name               = "staging-gke-subnet"
+pods_secondary_range_name     = "staging-gke-pods"
+services_secondary_range_name = "staging-gke-services"
+cluster_name                  = "cluster"
+node_machine_type             = "e2-standard-2"
+node_min_count                = 1
+node_max_count                = 4

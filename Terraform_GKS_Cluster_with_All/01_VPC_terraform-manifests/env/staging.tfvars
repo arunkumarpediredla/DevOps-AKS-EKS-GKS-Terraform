@@ -1,0 +1,8 @@
+project_id              = "REPLACE_WITH_YOUR_GCP_PROJECT_ID"
+region                  = "asia-south1"
+environment_name        = "staging"
+business_division       = "retail"
+network_name            = "retail-staging-gke-vpc"
+node_subnet_cidr        = "10.40.0.0/20"
+pods_secondary_cidr     = "10.41.0.0/16"
+services_secondary_cidr = "10.42.0.0/20"
