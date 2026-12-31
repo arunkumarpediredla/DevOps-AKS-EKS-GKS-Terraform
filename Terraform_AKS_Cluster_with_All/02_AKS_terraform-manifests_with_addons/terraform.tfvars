@@ -1,0 +1,6 @@
+environment_name     = "dev"
+business_division    = "retail"
+resource_group_name  = "retail-dev-aks-rg"
+virtual_network_name = "retail-dev-aks-vnet"
+aks_subnet_name      = "aks-nodes"
+cluster_name         = "aksdemo"

@@ -1,0 +1,9 @@
+location                      = "Central India"
+environment_name              = "staging"
+business_division             = "retail"
+resource_group_name           = "retail-staging-aks-rg"
+virtual_network_name          = "retail-staging-aks-vnet"
+virtual_network_address_space = ["10.30.0.0/16"]
+aks_subnet_name               = "aks-nodes"
+aks_subnet_address_prefixes   = ["10.30.0.0/22"]
+egress_public_ip_name         = "retail-staging-aks-egress-pip"

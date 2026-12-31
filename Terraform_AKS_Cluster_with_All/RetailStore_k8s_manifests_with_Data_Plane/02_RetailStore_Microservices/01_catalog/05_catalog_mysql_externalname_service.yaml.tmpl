@@ -1,0 +1,10 @@
+# Rendered from the Azure MySQL Terraform output before applying.
+apiVersion: v1
+kind: Service
+metadata:
+  name: catalog-mysql
+spec:
+  type: ExternalName
+  externalName: __CATALOG_MYSQL_FQDN__
+  ports:
+    - port: 3306

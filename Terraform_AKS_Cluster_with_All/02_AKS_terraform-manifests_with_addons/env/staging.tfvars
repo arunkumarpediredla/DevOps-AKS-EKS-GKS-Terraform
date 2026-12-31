@@ -1,0 +1,7 @@
+environment_name      = "staging"
+business_division     = "retail"
+resource_group_name   = "retail-staging-aks-rg"
+virtual_network_name  = "retail-staging-aks-vnet"
+aks_subnet_name       = "aks-nodes"
+egress_public_ip_name = "retail-staging-aks-egress-pip"
+cluster_name          = "aksdemo"

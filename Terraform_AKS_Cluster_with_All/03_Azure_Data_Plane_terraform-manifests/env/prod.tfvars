@@ -1,0 +1,7 @@
+environment_name               = "prod"
+business_division              = "retail"
+resource_group_name            = "retail-prod-aks-rg"
+egress_public_ip_name          = "retail-prod-aks-egress-pip"
+mysql_admin_username           = "retail_admin"
+postgres_admin_username        = "retail_admin"
+cosmos_container_partition_key = "/customerId"
